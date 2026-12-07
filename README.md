@@ -8,11 +8,11 @@ Download the installers from the [Releases](../../releases) page. macOS installe
 
 | Plug-in | What it is |
 | --- | --- |
-| SoundBunker Armoury | 11 mix and master effects (free) |
-| NUCLEAR | Wavetable synthesiser |
-| NAPALM | Virtual analogue synthesiser |
-| SHRAPNEL | Drum machine and sample instrument |
-| FALLOUT | Extreme saturation |
-| SENTINEL | Precision mastering console |
+| Armoury | 11 mix and master effects (free): Armoury EQ, Armoury Comp... |
+| Nuclear | Wavetable synthesiser |
+| Napalm | Virtual analogue synthesiser |
+| Shrapnel | Drum machine and sample instrument |
+| Fallout | Extreme saturation |
+| Sentinel | Precision mastering console |
 
 Support: bookings@soundbunker.pt

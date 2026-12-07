@@ -1,4 +1,4 @@
-# Builds the SB COMPLETE Windows setup from the products' published Windows installers (releases <product>-<version>).
+# Builds the SoundBunker Complete Windows setup from the products' published Windows installers (releases <product>-<version>).
 name: complete
 on:
   workflow_dispatch:
@@ -6,7 +6,7 @@ on:
       version:
         description: Version of the product releases to bundle
         required: true
-        default: "1.0.2"
+        default: "1.0.4"
 permissions:
   contents: read
 jobs:
@@ -26,7 +26,7 @@ jobs:
             if ($LASTEXITCODE -ne 0) { throw "No Windows installer in release $p-$env:V" }
           }
           Get-ChildItem stage
-      - name: Build SB COMPLETE setup
+      - name: Build SoundBunker Complete setup
         shell: pwsh
         run: |
           $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
@@ -46,5 +46,5 @@ jobs:
           if ($vst3.Count -lt 16) { throw "Only $($vst3.Count) VST3 plug-ins installed (expected 16: 11 Armoury effects + 5)" }
       - uses: actions/upload-artifact@v4
         with:
-          name: SB-COMPLETE-Windows-x64-Setup
+          name: SoundBunker-Complete-Windows-x64-Setup
           path: dist/*.exe
